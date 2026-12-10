@@ -117,10 +117,15 @@ function getNomeTecnico(trigrama) {
   
   const tecnico = trigrama.toString().trim().toUpperCase();
   
-  if (tecnico === "WSO") return "3° Sgt Sousa";
-  if (tecnico === "BND") return "2° Sgt Brando";
-  if (tecnico === "LUE") return "2° Sgt Luender";
-  
+  if (tecnico === "WSO") {
+      return "3° Sgt Sousa";
+  }
+  if (tecnico === "BND") {
+      return "2° Sgt Brando";
+  }
+  if (tecnico === "LUE") {
+      return "2° Sgt Luender";
+  }
   return tecnico;
 }
 
