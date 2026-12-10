@@ -112,13 +112,16 @@ function imprimeMonoculo(doc, coordenadasStr, eixoX, diagramStartY) {
     return { tableData: tableData, finalY: diagramStartY + Y_ALTURA_ESCALADA + 10 }; 
 }
 
-// Traduz o código do técnico para o nome completo
 function getNomeTecnico(trigrama) {
-    const tecnico = trigrama;
-    if (tecnico === "WSO") return "3° Sgt Sousa";
-    if (tecnico === "BND") return "2° Sgt Brando";
-    if (tecnico === "LUE") return "2° Sgt Luender";
-    return tecnico; 
+  if (!trigrama) return ""; // Evita erro se a célula estiver vazia
+  
+  const tecnico = trigrama.toString().trim().toUpperCase();
+  
+  if (tecnico === "WSO") return "3° Sgt Sousa";
+  if (tecnico === "BND") return "2° Sgt Brando";
+  if (tecnico === "LUE") return "2° Sgt Luender";
+  
+  return tecnico;
 }
 
 // Mapeia a lógica de impressão para uma página
