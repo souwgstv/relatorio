@@ -116,6 +116,7 @@ function imprimeMonoculo(doc, coordenadasStr, eixoX, diagramStartY) {
 function getNomeTecnico(trigrama) {
     const tecnico = trigrama;
     if (tecnico === "WSO") return "3° Sgt Sousa";
+    if (tecnico === "BND") return "2° Sgt Brando";
     if (tecnico === "LUE") return "2° Sgt Luender";
     return tecnico; 
 }
